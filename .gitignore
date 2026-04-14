@@ -1,0 +1,39 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials/
+*.credentials.json
+
+# Google OAuth tokens
+.gcal/
+.gsheets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local scratch (personal, not for git)
+*.local.md
+scratch/
+tmp/
+
+# Claude Code local settings (per-machine)
+.claude/settings.local.json
